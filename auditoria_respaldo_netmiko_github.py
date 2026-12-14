@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Auditoría y respaldo de configuraciones de red mediante SSH y Netmiko.
+Tarea semana 6 Auditoría y respaldo de configuraciones de red mediante SSH y Netmiko.
 
 Permite realizar una prueba de respaldo, simular un timeout, ejecutar
 una simulación de respaldo SSH y conectarse a un equipo Cisco IOS autorizado.
