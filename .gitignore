@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Archivos de auditoría y respaldos de equipos
+respaldo_*.txt
+
+# Credenciales y archivos de configuración privada
+.env.*
+*.key
+*.pem
+
+# Registro local de auditoría
+auditoria_red.log
